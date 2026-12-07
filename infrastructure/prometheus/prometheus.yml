@@ -1,0 +1,10 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: cloudops
+    metrics_path: /metrics/
+    static_configs:
+      - targets:
+          - cloudops:8000

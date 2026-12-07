@@ -1,0 +1,14 @@
+.git
+.venv
+.env
+.env.postgres
+.env.local
+__pycache__
+**/__pycache__
+.pytest_cache
+.ruff_cache
+*.pyc
+*.db
+*.db-shm
+*.db-wal
+.DS_Store

@@ -1,0 +1,30 @@
+
+# Local configuration and databases
+.env
+.env.postgres
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
+
+# Secrets and local databases
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
